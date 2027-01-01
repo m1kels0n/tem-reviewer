@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="description" content="A simple, offline reviewer for a doctoral comprehensive exam in technology education management.">
+<meta name="theme-color" content="#f6f7f2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#12201d" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="TEM Reviewer">
+<title>TEM Reviewer</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <button class="back" id="back" type="button" aria-label="Go back" hidden>&#8249;</button>
+  <a class="brand" href="#/today">TEM Reviewer</a>
+  <a class="find" href="#/search">Search</a>
+</header>
+<main id="main" tabindex="-1"><p class="muted">Loading your reviewer&hellip;</p></main>
+<div id="dock" class="dock" hidden></div>
+<nav class="tabs" aria-label="Main">
+  <a href="#/today" data-tab="today"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg>Today</a>
+  <a href="#/courses" data-tab="courses"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.600-5-2-8-2v14c3 0 6 .4 8 2 2-1.600 5-2 8-2V4c-3 0-6 .4-8 2zM12 6v14"/></svg>Lessons</a>
+  <a href="#/exam" data-tab="exam"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19zM14 7l3 3"/></svg>Exam</a>
+  <a href="#/research" data-tab="research"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM9 11h7M9 15h7M9 7h3"/></svg>Ch. 1&ndash;3</a>
+  <a href="#/tools" data-tab="tools"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>Tools</a>
+</nav>
+<noscript>This reviewer needs JavaScript. Please turn it on in your browser settings.</noscript>
+<script src="content/citations.js"></script>
+<script src="content/tem601.js"></script>
+<script src="content/tem602.js"></script>
+<script src="content/tem603.js"></script>
+<script src="content/tem604.js"></script>
+<script src="content/tem605.js"></script>
+<script src="content/tem606.js"></script>
+<script src="content/tem607.js"></script>
+<script src="content/tem609.js"></script>
+<script src="content/questions.js"></script>
+<script src="content/research.js"></script>
+<script src="content/plan.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
